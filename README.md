@@ -16,7 +16,7 @@ A small Windows tray program that repairs text typed in the wrong keyboard layou
 ## How to start
 
 1. Windows 10 or 11 with the usual Russian and English (US) keyboards. Nothing else has to be installed.
-2. Start `LayoutFix.exe`. A blue icon with the letter Я appears near the clock.
+2. Download `LayoutFix.exe` from [Releases](https://github.com/playyota228-coder/LayoutFix/releases/latest) and start it. A blue icon with the letter Я appears near the clock.
 3. If you want it always, tick "Start with Windows" in the menu of the icon. It is off at first.
 
 The file is not signed, a certificate costs money. Windows SmartScreen or an antivirus may warn you, also because the program listens to the keyboard, as every program of this kind must. You can read the code and build it yourself, see below.
