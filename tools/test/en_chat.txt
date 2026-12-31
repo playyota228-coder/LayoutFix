@@ -1,0 +1,107 @@
+## Own sentences, written for this test.
+hi, how are you?
+I am fine, thanks, and you?
+can you send me the link?
+what time does it start?
+no idea, let me check
+I think we should wait until tomorrow
+the file is in the downloads folder
+it does not work on my laptop
+did you try to restart it?
+yes, twice, still the same error
+ok, give me five minutes
+where is the settings button?
+I can't find it anywhere
+it's in the top right corner
+thanks, you're the best!
+don't forget to save your work
+we'll meet at the station at six
+she said she wouldn't come
+that's fine with me
+who is playing tonight?
+the weather is awful, it's been raining all day
+my cat broke a glass this morning
+I need to buy bread, milk and eggs
+how much does it cost?
+is there a discount for students?
+we lost two games in a row
+good luck with your exam
+happy birthday! have a great day
+see you later
+good night
+the train was late again
+I left my keys at home
+do you want some tea?
+let's order a pizza
+pepperoni or mushrooms?
+both, why not
+the movie was better than the book
+no spoilers please
+I haven't seen it yet
+this song is stuck in my head
+turn the volume down a bit
+the screen flickers when I open the game
+update your graphics driver first
+it still lags
+my ping is three hundred, this is unplayable
+lol what was that
+brb, someone is at the door
+idk, ask him
+btw the server is down
+gg, well played
+nah, I'm too tired
+make the button bigger and the background darker
+the text is too small to read
+use a different font for the title
+remove the empty line at the end
+sort the table by date
+write a short story about autumn
+explain it in simple words
+why is the sky blue?
+how do I cook rice?
+translate this sentence into German
+what is the capital of Australia?
+the function returns null when the list is empty
+fix the bug in the login form
+add a test for the new parser
+rename this variable, please
+the build fails on the second step
+check the logs and tell me what you see
+run the script again with the debug option
+the database connection timed out
+restore the backup from last week
+open the terminal and type the command
+copy the folder to the other drive
+install the latest version of the package
+merge the branch after the review
+the installer needs administrator rights
+clear the browser cache and try again
+the page loads slowly on mobile
+click the icon in the tray to open the menu
+press any key to continue
+my phone battery dies too fast
+the camera is great but the speakers are weak
+he quickly jumped over the lazy fox
+quartz, jade and opal are gemstones
+the xylophone player was amazing
+vegetables, fruit and some yoghurt
+I'd rather stay home today
+they've already left
+you should've told me
+it isn't fair
+who's there?
+what's up?
+nothing much, just working
+we are stuck in traffic
+be careful, the road is icy
+the kids are asleep
+grandma baked an apple pie
+I'll call you back in an hour
+sorry, wrong number
+sounds good to me
+never mind, I found it
+that makes no sense
+are you sure about this?
+absolutely
+maybe
+of course not

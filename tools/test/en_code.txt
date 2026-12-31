@@ -1,0 +1,46 @@
+## Own command lines and bits of code, typed in the English layout. Nothing here may change.
+git add . && git commit -m "fix typo" && git push
+git checkout -b feature/new-menu
+cd ../src && ls -la
+npm run build -- --watch
+docker compose up -d
+pip install -r requirements.txt
+python main.py --input data.csv --verbose
+ssh user@192.168.0.10
+ping 8.8.8.8 -t
+ipconfig /all
+dir /s /b *.txt
+Get-ChildItem -Recurse | Select-Object Name, Length
+Set-Location C:\Projects\demo
+if (x > 0) { y = x * 2; } else { y = 0; }
+for (int i = 0; i < n; i++) sum += arr[i];
+const res = await fetch(url);
+let idx = arr.findIndex(e => e.id === id);
+def foo(a, b, *args, **kwargs):
+return self.x + self.y
+import os, sys, re
+from math import sqrt, pi
+SELECT id, name FROM users WHERE age > 18 ORDER BY name;
+#include <stdio.h>
+int main(void) { printf("ok\n"); return 0; }
+char *buf = malloc(len + 1);
+<div class="box"><span>text</span></div>
+.box { color: red; margin: 0 auto; }
+var btn = document.querySelector("#btn");
+btn.onclick = () => alert(msg);
+echo $PATH
+export FOO=bar
+chmod +x run.sh
+tar -xzf pkg.tar.gz
+curl -s https://example.com/api | jq .
+kubectl get pods -n kube-system
+ffmpeg -i in.mp4 -vf scale=1280:-1 out.mp4
+sudo apt update && sudo apt upgrade -y
+ps aux | grep nginx
+vim ~/.bashrc
+cat log.txt | sort | uniq -c
+netstat -ano | findstr LISTENING
+taskkill /pid 4242 /f
+reg query HKCU\Software
+hwnd wparam lparam hkl vk idx tmp ptr cfg ctx req resp
+kbd mmap ioctl fopen strcpy sprintf atoi

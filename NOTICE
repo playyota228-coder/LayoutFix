@@ -1,0 +1,13 @@
+LayoutFix
+The MIT licence in LICENSE covers the code.
+
+The language model src/model.bin, which is also inside LayoutFix.exe, is adapted from the word lists
+content/2018/en/en_50k.txt and content/2018/ru/ru_50k.txt of the project FrequencyWords by Hermit Dave
+https://github.com/hermitdave/FrequencyWords
+made from the OpenSubtitles 2018 corpus (http://www.opensubtitles.org, https://opus.nlpl.eu).
+The content of FrequencyWords is licensed under Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: words with other signs were left out, "ё" was joined with "е", counts were turned into rounded
+probabilities, letter triple probabilities were added, and own words from tools/extra_en.txt and
+tools/extra_ru.txt were added. The model file src/model.bin is shared under the same licence, CC BY-SA 4.0.

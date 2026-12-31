@@ -1,0 +1,120 @@
+## keep TEXT: typed right in the English layout and must stay. keepru: the same in the Russian layout.
+## fix KEYS = RESULT: typed with the English layout on by mistake. fixru: typed with the Russian layout on by mistake.
+keep git status
+keep git commit -m
+keep npm install
+keep cd ..
+keep ls
+keep dir
+keep https://example.com/page
+keep www.example.com
+keep example.com
+keep name@example.com
+keep src/main/index.html
+keep C:\Windows\System32
+keep D:\Games\save.dat
+keep readme.md
+keep setup.exe
+keep my_variable_name
+keep getElementById
+keep YouTube
+keep iPhone
+keep USB
+keep NASA
+keep HTTP API JSON
+keep GTX1060
+keep mp3
+keep h264
+keep x86
+keep --help
+keep -rf
+keep $HOME
+keep ~/.config
+keep #include
+keep kbdru.dll
+keep strlen
+keep malloc
+keep printf
+keep struct
+keep nginx
+keep vscode
+keep ctrl
+keep qwerty
+keep wasd
+keep hmm
+keep brrr
+keep d d d w w a a d
+keep jpg png svg
+keep "hello"
+keep (maybe)
+keep Kyrgyzstan
+keep Schwarzenegger
+keep don't
+keep rock'n'roll
+keep a b c d e
+keep x y z
+keep xD
+keep :)
+keep 50,000
+keep 12.5
+keep 18:30
+keepru привет
+keepru да
+keepru я
+keepru ы
+keepru ммм
+keepru ааааа
+keepru т.д.
+keepru и т.п.
+keepru кто-то
+keepru СССР
+keepru ЦУП
+keepru Ж)
+keepru взаимодейтсвие
+keepru здрасьте
+keepru синхрофазотрон
+keepru Бишкек
+keepru щи
+keepru хз
+keepru мб
+keepru спс
+keepru 5 шт
+keepru йцукен
+fix ghbdtn = привет
+fix Ghbdtn? rfr ltkf& = Привет, как дела?
+fix z yt gjybvf. = я не понимаю
+fix f z b yt pyfk = а я и не знал
+fix k.,k. = люблю
+fix ,jkmijq gj;fh = большой пожар
+fix ,elm lj,h = будь добр
+fix 'nj = это
+fix 'nj cnhfyyj/ = это странно.
+fix {jhjij = Хорошо
+fix j,]zdktybt = объявление
+fix jrtq = окей
+fix yt = не
+fix ytn = нет
+fix rfr = как
+fix xnj = что
+fix lf = да
+fix lf? rjytxyj = да, конечно
+fix b n/l/ = и т.д.
+fix rnj-nj ghbitk = кто-то пришел
+fix ndj. hf,jne = твою работу
+fix gk.cs = плюсы
+fix lfdfq cj[hfybv 'njn afqk = давай сохраним этот файл
+fix git cj[hfybk = git сохранил
+fix GHBDTN = ПРИВЕТ
+fix pljhjdj! = здорово!
+fix yfgbib vyt gbcmvj = напиши мне письмо
+fix gthtpfuheprf = перезагрузка
+fix cby[hjafpjnhjy = синхрофазотрон
+fixru руддщ = hello
+fixru Руддщб рщц фку нщг, = Hello, how are you?
+fixru пше сщььше = git commit
+fixru ш вщтэе лтщц = i don't know
+fixru еру ащч = the fox
+fixru црфе = what
+fixru нуы = yes
+fixru пщщв ьщктштп = good morning
+fixru ,сщьзфсе = ?compact
